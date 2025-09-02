@@ -73,7 +73,7 @@ namespace matchingGame
 
         private void label_Click(object sender, EventArgs e)
         {
-
+            
             // The timer is only on after two non-matching 
             // icons have been shown to the player, 
             // so ignore any clicks if the timer is running
@@ -99,7 +99,7 @@ namespace matchingGame
                 if (firstClicked == null)
                 {
                     firstClicked = clickedLabel;
-                    firstClicked.ForeColor = Color.Black;
+                    firstClicked.ForeColor = Color.Red;
 
                     return;
                 }
@@ -109,7 +109,7 @@ namespace matchingGame
                 // so this must be the second icon the player clicked
                 // Set its color to black
                 secondClicked = clickedLabel;
-                secondClicked.ForeColor = Color.Black;
+                secondClicked.ForeColor = Color.Red;
                 // Check to see if the player won
 
                 //CheckForWinner();
@@ -122,14 +122,19 @@ namespace matchingGame
                 // black and reset firstClicked and secondClicked 
                 // so the player can click another icon
                 if (firstClicked.Text != secondClicked.Text)
-                {
+                { 
+                    firstClicked.ForeColor=Color.Black;
+                    secondClicked.ForeColor=Color.Black;
                     firstClicked = null;
                     secondClicked = null;
                     //timer1.Start();
+                   
                     MessageBox.Show("first and second not match");
                     return;
                 }
                 timer1.Start();
+
+               
                 CheckForWinner();
             }
         }
