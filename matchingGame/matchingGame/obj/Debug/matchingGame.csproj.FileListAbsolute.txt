@@ -5,3 +5,12 @@ E:\BlogSourceCode\C# application\matchingGame\matchingGame\obj\Debug\matchingGam
 E:\BlogSourceCode\C# application\matchingGame\matchingGame\obj\Debug\matchingGame.csproj.GenerateResource.Cache
 E:\BlogSourceCode\C# application\matchingGame\matchingGame\obj\Debug\matchingGame.exe
 E:\BlogSourceCode\C# application\matchingGame\matchingGame\obj\Debug\matchingGame.pdb
+E:\My-GitHub\Form\Csharp-windows-form-sample\matchingGame\matchingGame\bin\Debug\matchingGame.exe.config
+E:\My-GitHub\Form\Csharp-windows-form-sample\matchingGame\matchingGame\bin\Debug\matchingGame.exe
+E:\My-GitHub\Form\Csharp-windows-form-sample\matchingGame\matchingGame\bin\Debug\matchingGame.pdb
+E:\My-GitHub\Form\Csharp-windows-form-sample\matchingGame\matchingGame\obj\Debug\matchingGame.csproj.AssemblyReference.cache
+E:\My-GitHub\Form\Csharp-windows-form-sample\matchingGame\matchingGame\obj\Debug\matchingGame.Properties.Resources.resources
+E:\My-GitHub\Form\Csharp-windows-form-sample\matchingGame\matchingGame\obj\Debug\matchingGame.csproj.GenerateResource.cache
+E:\My-GitHub\Form\Csharp-windows-form-sample\matchingGame\matchingGame\obj\Debug\matchingGame.csproj.CoreCompileInputs.cache
+E:\My-GitHub\Form\Csharp-windows-form-sample\matchingGame\matchingGame\obj\Debug\matchingGame.exe
+E:\My-GitHub\Form\Csharp-windows-form-sample\matchingGame\matchingGame\obj\Debug\matchingGame.pdb
